@@ -1,0 +1,13 @@
+{
+  "VEILRUNNER_RITUS": {
+    "Tier": {
+      "CriticalHit":  "Critical Hit",
+      "StrongHit":    "Strong Hit",
+      "Hit":          "Hit",
+      "Contested":    "Contested",
+      "GrazingHit":   "Grazing Hit",
+      "Miss":         "Miss",
+      "CriticalMiss": "Critical Miss"
+    }
+  }
+}

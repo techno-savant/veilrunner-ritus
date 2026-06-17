@@ -1,0 +1,22 @@
+# AI tools
+.claude/
+.cursor/
+.copilot/
+.continue/
+.aider*
+.codeium/
+.tabnine/
+.ai/
+openspec/
+CLAUDE.md
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
