@@ -19,8 +19,8 @@ export interface VeilrunnerCheckConfig {
   /** Margin ≥ strongHitMargin → Strong Hit   (strong-hit). */
   readonly strongHitMargin:  number;
   /**
-   * Margin in [-grazingZone, -1] → Grazing Hit (glancing).
-   * Margin of exactly 0          → Contested   (close-hit).
+   * Margin in [-grazingZone, -1] → Near Hit / ½ damage (glancing).
+   * Margin of exactly 0          → Contested — triggers secondary opposed roll (close-hit).
    * Margin < -grazingZone and > -critMissZone → Complete Miss (miss).
    */
   readonly grazingZone:   number;

@@ -5,9 +5,21 @@
       "StrongHit":    "Strong Hit",
       "Hit":          "Hit",
       "Contested":    "Contested",
-      "GrazingHit":   "Grazing Hit",
+      "NearHit":      "Near Hit",
       "Miss":         "Miss",
       "CriticalMiss": "Critical Miss"
+    },
+    "Damage": {
+      "CriticalHit":  "2× damage",
+      "StrongHit":    "1.5× damage",
+      "Hit":          "full damage",
+      "Contested":    "½ or full — opposed roll",
+      "NearHit":      "½ damage",
+      "Miss":         "no damage",
+      "CriticalMiss": "no damage"
+    },
+    "PostRollAction": {
+      "HeroPointReroll": "Hero Point — Reroll"
     }
   }
 }

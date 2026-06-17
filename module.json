@@ -3,17 +3,13 @@
   "title": "Veilrunner — Alea Ritus",
   "description": "Part of the Demiurge Toolkit. Registers the Veilrunner dice resolution ritus with Alea, providing the seven-degree success mechanic and core roll schemas.",
   "version": "0.1.0",
-  "compatibility": { "minimum": "13", "verified": "13" },
+  "compatibility": { "minimum": "12", "verified": "12" },
   "authors": [{ "name": "techno.savant", "url": "https://github.com/techno-savant" }],
   "esmodules": ["dist/veilrunner-ritus.js"],
   "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
-  "dependencies": [
-    {
-      "id": "alea-core",
-      "type": "module",
-      "compatibility": { "minimum": "0.1.0" }
-    }
-  ],
+  "relationships": {
+    "requires": [{ "id": "alea-core", "type": "module" }]
+  },
   "socket": false,
   "url": "https://github.com/techno-savant/veilrunner-ritus",
   "manifest": "https://github.com/techno-savant/veilrunner-ritus/releases/latest/download/module.json",
